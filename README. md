@@ -1,0 +1,16 @@
+# 📰 News App – Week 3 Internship Project
+
+This News App is developed as part of Week 3 of my Android Development Internship at SyntexHub.
+
+## 📱 Features
+- Fetches latest news using API
+- Displays news using RecyclerView
+- Opens full article in browser/WebView
+- Simple and clean UI
+
+## 🛠️ Technologies Used
+- Android Studio
+- Java / Kotlin
+- Retrofit
+- RecyclerView
+- News API
